@@ -16,3 +16,15 @@ App workflow:
 
 
 Screenshots
+1. Task create:
+![Task Create](https://user-images.githubusercontent.com/5203279/49607947-6bf2a780-f9bd-11e8-90b3-48f4de6f58a9.png)
+2. Store Manager Screen:
+![store manager dashboard](https://user-images.githubusercontent.com/5203279/49607911-554c5080-f9bd-11e8-95e7-a773f82ee572.png)
+3. Delivery Person dashboard - new task
+![new task](https://user-images.githubusercontent.com/5203279/49607980-7e6ce100-f9bd-11e8-81b6-eeaef791129d.png)
+4. Delivery person dashboard - accepted task
+![accept task](https://user-images.githubusercontent.com/5203279/49608032-a3f9ea80-f9bd-11e8-88d7-7f124fef407a.png)
+5. Store manager notified
+![notification](https://user-images.githubusercontent.com/5203279/49608689-4f576f00-f9bf-11e8-9acd-136aaacdc605.png)
+6. Store Manager - Task state transitions
+![state transitions](https://user-images.githubusercontent.com/5203279/49608790-95acce00-f9bf-11e8-8081-6bffff0e16e2.png)
